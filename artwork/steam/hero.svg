@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="620" viewBox="0 0 1920 620">
+<defs>
+<style>
+.m { font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; }
+.g { fill: #5ef28a; }
+.d { fill: #245c37; }
+</style>
+<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+<rect width="4" height="1" fill="#0e1d12" opacity="0.5"/>
+</pattern>
+</defs>
+<rect width="1920" height="620" fill="#080c09"/>
+<rect width="1920" height="620" fill="url(#scan)"/>
+<g class="m g" font-size="12.9">
+<text x="80" y="150" xml:space="preserve" textLength="748" lengthAdjust="spacingAndGlyphs">########  ########      ######         ######  ####    ### #########</text>
+<text x="80" y="165" xml:space="preserve" textLength="748" lengthAdjust="spacingAndGlyphs">##   ###  ##   ###   ##     ###     ##     ##  ##      #   ##     # </text>
+<text x="80" y="180" xml:space="preserve" textLength="748" lengthAdjust="spacingAndGlyphs">##    ##  ##    ##  ##       ###   ##       #  ##      #   ##     # </text>
+<text x="80" y="195" xml:space="preserve" textLength="748" lengthAdjust="spacingAndGlyphs">##    ##  ##    ##  #    #    ##   #        #  ##      #   ##       </text>
+<text x="80" y="210" xml:space="preserve" textLength="748" lengthAdjust="spacingAndGlyphs">##    ##  ##    ## ##   ##     ## ##           ##      #   ##    #  </text>
+<text x="80" y="225" xml:space="preserve" textLength="748" lengthAdjust="spacingAndGlyphs">##   ##   ##   ##  ##   ###    ## ##           ##      #   ##    #  </text>
+<text x="80" y="240" xml:space="preserve" textLength="748" lengthAdjust="spacingAndGlyphs">######    ## ###   ##   ####   ## ##           ##      #   #######  </text>
+<text x="80" y="255" xml:space="preserve" textLength="748" lengthAdjust="spacingAndGlyphs">##    ##  ##  ##   ##   ####   ## ##           ##      #   ##    #  </text>
+<text x="80" y="270" xml:space="preserve" textLength="748" lengthAdjust="spacingAndGlyphs">##     ## ##   ##  ##    ###   ## ##     ##### ##      #   ##    #  </text>
+<text x="80" y="285" xml:space="preserve" textLength="748" lengthAdjust="spacingAndGlyphs">##     ## ##   ##  ###    ##   ## ###      ##  ##      #   ##       </text>
+<text x="80" y="300" xml:space="preserve" textLength="748" lengthAdjust="spacingAndGlyphs">##     ## ##    ##  ##    #    #   ##      ##  ##      #   ##       </text>
+<text x="80" y="315" xml:space="preserve" textLength="748" lengthAdjust="spacingAndGlyphs">##     ## ##    ##  ###       ##   ###     ##  ###     #   ##     # </text>
+<text x="80" y="330" xml:space="preserve" textLength="748" lengthAdjust="spacingAndGlyphs">##    ##  ##     ##  ###     ##     ###   ###   ###   #    ##     # </text>
+<text x="80" y="345" xml:space="preserve" textLength="748" lengthAdjust="spacingAndGlyphs">########  ####    ###   ######         ####       #####    #########</text>
+<text x="80" y="360" xml:space="preserve" textLength="748" lengthAdjust="spacingAndGlyphs">##                                                                  </text>
+<text x="80" y="375" xml:space="preserve" textLength="748" lengthAdjust="spacingAndGlyphs">##########                                                          </text>
+<text x="80" y="390" xml:space="preserve" textLength="748" lengthAdjust="spacingAndGlyphs">##                                                                  </text>
+<text x="80" y="405" xml:space="preserve" textLength="748" lengthAdjust="spacingAndGlyphs">##                                                                  </text>
+<text x="80" y="420" xml:space="preserve" textLength="748" lengthAdjust="spacingAndGlyphs">####                                                                </text>
+</g>
+<text class="m g" x="90" y="490" font-size="34">厄运地牢</text>
+<text class="m d" x="90" y="535" font-size="20">ASCII 地牢 · 永久死亡 · 26 层</text>
+<g class="m" font-size="26">
+<text class="d" x="1130" y="130" xml:space="preserve">######################</text>
+<text class="d" x="1130" y="156" xml:space="preserve">#....................#</text>
+<text class="d" x="1130" y="182" xml:space="preserve">#....................#</text>
+<text class="d" x="1130" y="208" xml:space="preserve">#....................#</text>
+<text class="d" x="1130" y="234" xml:space="preserve">#....................#</text>
+<text class="d" x="1130" y="260" xml:space="preserve">#....................#</text>
+<text class="d" x="1130" y="286" xml:space="preserve">#....................#</text>
+<text class="d" x="1130" y="312" xml:space="preserve">#....................#</text>
+<text class="d" x="1130" y="338" xml:space="preserve">#....................#</text>
+<text class="d" x="1130" y="364" xml:space="preserve">######################</text>
+<text class="g" x="1234" y="208">@</text>
+<text class="g" x="1364" y="182">g</text>
+<text class="g" x="1390" y="260">&lt;</text>
+</g>
+</svg>
